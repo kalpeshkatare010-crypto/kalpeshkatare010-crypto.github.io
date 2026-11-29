@@ -339,3 +339,14 @@ html.noanim .ln>span,html.noanim .fade{transform:none;opacity:1}
 .ev dl{display:grid;grid-template-columns:auto 1fr;gap:14px 26px;font-size:17px;line-height:1.5}
 .ev dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:5px}
 @media (max-width:900px){.ph2 .art{right:auto;left:50%;top:11vh;width:118vw;margin-left:-59vw}.ph2 .meta2{grid-template-columns:1fr 1fr}.lead2,.stats{grid-template-columns:1fr}.band{aspect-ratio:4/5}.band img{width:92%}.ph2 h1{font-size:clamp(54px,16vw,90px)}}
+/* photo galleries */
+.gal{padding:clamp(90px,14vh,160px) var(--wrap) 0}
+.gal .gh{font-size:clamp(28px,3.2vw,52px);font-weight:450;letter-spacing:-.035em;line-height:1.08;margin:14px 0 clamp(28px,4vh,48px);max-width:22ch}
+.gal figure{margin:0;border-radius:6px;overflow:hidden;background:var(--grey);box-shadow:0 30px 80px rgba(0,0,0,.12)}
+.gal figure img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.gal figure:hover img{transform:scale(1.03)}
+.gal .g2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,28px)}
+.gal .g2 figure{aspect-ratio:10/11}
+.gal .wide{aspect-ratio:16/9}
+.gal .cap{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:18px}
+@media(max-width:700px){.gal .g2{grid-template-columns:1fr}.gal .wide{aspect-ratio:4/3}}
