@@ -120,3 +120,28 @@ if(fl){var items=$$('[data-g]');
     $('#wl').classList.toggle('hide',v!=='list');$('#wg').classList.toggle('hide',v!=='grid')})});
 }
 })();
+/* ---------- v2: statement fill + horizontal gallery ---------- */
+(function(){
+var D=document,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fills=[].slice.call(D.querySelectorAll('[data-fill]'));
+fills.forEach(function(f){
+  var html='';[].slice.call(f.childNodes).forEach(function(n){
+    var bl=n.nodeType===1&&n.classList.contains('bl');var t=n.textContent;
+    t.split(/(\s+)/).forEach(function(w){html+=/^\s+$/.test(w)||!w?w:'<span class="w'+(bl?' bl':'')+'">'+w+'</span>'});
+  });f.innerHTML=html;
+});
+var hz=D.querySelector('.hz'),trk=hz&&hz.querySelector('.trk'),bar=hz&&hz.querySelector('.bar2 i'),cnt=hz&&hz.querySelector('.cnt b'),cards=trk?trk.children.length:0;
+var desk=function(){return matchMedia('(min-width:901px)').matches&&!RM};
+function size(){if(!hz)return;if(desk()){hz.style.height=(trk.scrollWidth-innerWidth+innerHeight)+'px'}else{hz.style.height='';trk.style.transform=''}}
+addEventListener('resize',size);addEventListener('load',size);size();
+(function loop(){
+  var vh=innerHeight;
+  fills.forEach(function(f){var r=f.getBoundingClientRect(),ws=f.querySelectorAll('.w'),p=RM?1:Math.max(0,Math.min(1,(vh*.85-r.top)/(r.height+vh*.35)));
+    var k=Math.round(p*ws.length);for(var i=0;i<ws.length;i++)ws[i].classList.toggle('on',i<k)});
+  if(hz&&desk()){var r=hz.getBoundingClientRect(),dist=hz.offsetHeight-vh,p=Math.max(0,Math.min(1,-r.top/dist));
+    trk.style.transform='translate3d('+(-p*(trk.scrollWidth-innerWidth))+'px,0,0)';if(bar)bar.style.width=(p*100)+'%';if(cnt)cnt.textContent=String(Math.min(cards,1+Math.floor(p*cards*.999))).padStart(2,'0')}
+  requestAnimationFrame(loop);
+})();
+})();
+(function(){var t=document.querySelector('.hz .trk'),c=document.querySelector('.hz .cnt b');if(!t||!c)return;
+t.addEventListener('scroll',function(){var n=t.children.length,w=t.children[0].getBoundingClientRect().width;c.textContent=String(Math.min(n,1+Math.round(t.scrollLeft/(w+18)))).padStart(2,'0')},{passive:true})})();
