@@ -47,10 +47,10 @@ html.nold .ld{display:none}
 .fab span{position:absolute;width:34%;height:1.5px;background:#fff;transition:transform .4s var(--out)}
 .fab span:nth-child(1){transform:translateY(-4px)}.fab span:nth-child(2){transform:translateY(4px)}
 .menu-open .fab span:nth-child(1){transform:rotate(45deg)}.menu-open .fab span:nth-child(2){transform:rotate(-45deg)}
-.mn{position:fixed;top:0;right:0;bottom:0;z-index:80;width:min(520px,100%);background:var(--ink2);color:#fff;transform:translateX(calc(100% + 18vw));transition:transform .85s var(--ease);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(90px,14vh,150px) clamp(30px,6vw,90px) 46px}
-.mn::before{content:"";position:absolute;top:-10%;left:-17vw;width:18vw;height:120%;background:var(--ink2);border-radius:0 100% 100% 0/0 50% 50% 0;transform:scaleX(-1);transition:transform .85s var(--ease)}
+.mn{position:fixed;top:0;right:0;bottom:0;z-index:80;width:min(520px,100%);background:var(--ink2);color:#fff;transform:translateX(calc(100% + min(18vw,160px)));transition:transform .85s var(--ease);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(90px,14vh,150px) clamp(30px,6vw,90px) 46px}
+.mn::before{content:"";position:absolute;top:-10%;right:calc(100% - 1px);width:min(18vw,160px);height:120%;background:var(--ink2);border-radius:100% 0 0 100%/50% 0 0 50%;transform-origin:100% 50%;transform:scaleX(1);transition:transform .85s var(--ease)}
 .menu-open .mn{transform:none}
-.menu-open .mn::before{transform:scaleX(-1) translateX(100%)}
+.menu-open .mn::before{transform:scaleX(0)}
 .mn small{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.45);display:block;padding-bottom:22px;margin-bottom:26px;border-bottom:1px solid rgba(255,255,255,.15)}
 .mn nav a{display:flex;align-items:center;gap:20px;font-size:clamp(40px,5vw,56px);line-height:1.3;transform:translateX(70px);transition:transform .9s var(--out)}
 .menu-open .mn nav a{transform:none}
