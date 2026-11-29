@@ -356,3 +356,5 @@ html.noanim .ln>span,html.noanim .fade{transform:none;opacity:1}
 @media (max-width:900px){.ph2-polyconnect .art{width:64vw;margin-left:-32vw;top:10vh}}
 .band-polyconnect img{width:auto;height:84%;border-radius:4px}
 @media (max-width:900px){.band-polyconnect img{height:auto;width:78%}}
+/* phone "desktop site" mode: wide layout on a tall screen - keep hero laptop-shaped */
+@media (min-width:701px){.hero{height:min(100svh,78vw);min-height:560px}}
