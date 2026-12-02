@@ -360,3 +360,9 @@ html.noanim .ln>span,html.noanim .fade{transform:none;opacity:1}
 @media (min-width:701px){.hero{height:min(100svh,78vw);min-height:560px}}
 @media(max-width:700px){.toast{white-space:nowrap;font-size:14px;padding:13px 20px}}
 @media(max-width:700px){.ft .bt .l{flex-wrap:wrap;row-gap:22px}.ft .bt .l>div{white-space:nowrap}}
+/* single portrait photo + text */
+.gal .g1{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,90px);align-items:center;margin-top:clamp(24px,4vh,44px)}
+.gal .g1 figure{aspect-ratio:4/5}
+.gal .gt p{font-size:clamp(17px,1.3vw,21px);line-height:1.55;color:var(--muted);max-width:36ch;margin:0 0 18px}
+.gal .gt .gh{margin-top:0}
+@media(max-width:700px){.gal .g1{grid-template-columns:1fr}}
