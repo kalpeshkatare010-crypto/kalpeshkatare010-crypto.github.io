@@ -366,3 +366,7 @@ html.noanim .ln>span,html.noanim .fade{transform:none;opacity:1}
 .gal .gt p{font-size:clamp(17px,1.3vw,21px);line-height:1.55;color:var(--muted);max-width:36ch;margin:0 0 18px}
 .gal .gt .gh{margin-top:0}
 @media(max-width:700px){.gal .g1{grid-template-columns:1fr}}
+.hero .ph img[src*="collage"]{filter:none}
+.hero .ph picture{display:flex;justify-content:center;align-items:flex-end;height:100%;width:100%}
+@media (max-width:900px){.hero .ph picture{align-items:center}.hero .ph picture img{height:70%;transform:translateY(-4%)}}
+@media (max-width:900px){.hero .ph picture img{-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}}
