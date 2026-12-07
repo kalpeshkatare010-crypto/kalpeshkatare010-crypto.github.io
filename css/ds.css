@@ -498,3 +498,5 @@ a.fd-it:hover{background:rgba(255,255,255,.1);border-color:rgba(31,143,255,.6);t
 .fab,.menu-open .fab{background:#2340d6;isolation:isolate;box-shadow:0 14px 40px -8px rgba(90,80,255,.6),inset 0 1px 1px rgba(255,255,255,.45)}
 .ftt.mail{position:relative;overflow:hidden;isolation:isolate;background:#2340d6;box-shadow:0 24px 60px -16px rgba(90,80,255,.55),inset 0 1px 1px rgba(255,255,255,.35)}
 .ftt.mail::after{content:"";position:absolute;inset:-120% -40%;z-index:-1;background:conic-gradient(from 0deg,#1f8fff,#6a4dff,#00d4ff,#334bd3,#1f8fff);filter:blur(40px);animation:aurora 14s linear infinite}
+.ph2 .net{position:absolute;inset:0;z-index:1;-webkit-mask:linear-gradient(to top,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 30%,#000 62%);mask:linear-gradient(to top,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 30%,#000 62%)}
+.ph2 .net canvas{display:block}
