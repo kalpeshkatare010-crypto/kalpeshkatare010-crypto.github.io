@@ -505,3 +505,10 @@ a.fd-it:hover{background:rgba(255,255,255,.1);border-color:rgba(31,143,255,.6);t
 .band-net::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 55% 30% at 50% 50%,rgba(7,9,15,.85),rgba(7,9,15,0));pointer-events:none}
 .band-net img.logo{position:relative;z-index:2;width:46%;border-radius:0;box-shadow:none;filter:drop-shadow(0 6px 30px rgba(31,143,255,.25))}
 @media(max-width:700px){.band-net img.logo{width:78%}}
+.band-net .klogo{position:absolute;z-index:2;left:50%;bottom:9%;transform:translateX(-50%);display:flex;align-items:center;gap:14px;color:#fff}
+.band-net .klogo svg{height:clamp(30px,3.2vw,46px);width:auto}
+.band-net .klogo span{font:700 clamp(22px,2.4vw,34px)/1 Arial,sans-serif;letter-spacing:.22em}
+.band-rfid.band-net::before{display:none}
+.band-net .ag{position:absolute;z-index:2;left:50%;bottom:10%;transform:translateX(-50%);margin:0;padding:10px 22px;border:1.5px solid rgba(31,143,255,.8);color:#5aa9ff;font:500 clamp(15px,1.6vw,22px)/1 ui-monospace,Menlo,monospace;letter-spacing:.18em;background:rgba(10,30,70,.45);box-shadow:0 0 30px rgba(31,143,255,.25);white-space:nowrap;animation:agp 2.86s ease-in-out infinite}
+@keyframes agp{0%,100%{opacity:.55}50%{opacity:1}}
+.band-kapsify.band-net::before{display:none}

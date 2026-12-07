@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/ds.css?v=e20">
+<link rel="stylesheet" href="css/ds.css?v=e21">
 <script>try{if(sessionStorage.getItem('kk-v')&&0)document.documentElement.classList.add('nold')}catch(e){}</script>
 <noscript><style>.ld{display:none}.ln>span,.fade{transform:none!important;opacity:1!important}</style></noscript>
 </head>
@@ -39,13 +39,13 @@
 <main id="main">
 <section class="ph2 ph2-rfid" aria-label="Smart RFID Door Lock">
   <div class="bg" style="background:radial-gradient(ellipse 60% 70% at 70% 35%,#0f2f5c 0%,#0a1220 50%,#060709 100%)"></div>
-  <div class="art"><img src="img/ds/art-rfid.webp" alt="" fetchpriority="high"></div>
-  <div class="shade" style="background:linear-gradient(90deg,rgb(6,7,9) 0%,rgba(6,7,9,.82) 30%,rgba(6,7,9,0) 64%),linear-gradient(0deg,rgb(6,7,9) 0%,rgba(6,7,9,0) 48%)"></div>
+  <div class="net" data-motion="rfid" data-pos=".68,.42" data-mpos=".55,.28"></div>
+  <div class="shade" style="background:linear-gradient(90deg,rgb(6,7,9) 0%,rgba(6,7,9,.55) 28%,rgba(6,7,9,0) 60%),linear-gradient(0deg,rgb(6,7,9) 0%,rgba(6,7,9,.6) 30%,rgba(6,7,9,0) 60%)"></div>
   <div class="tx"><p class="k"><i class=""></i>Electronics · Prototype</p><h1>Smart RFID Door Lock</h1>
   <div class="meta2"><div><small>Role</small>Design & build</div><div><small>Field</small>Electronics · Embedded</div><div><small>Year</small>2023</div></div></div>
 </section>
 <section class="lead2"><span class="num">The idea</span><p class="big fade">An access-control prototype that reads RFID tags and keypad input, shows status on an LCD and switches a solenoid lock through a relay.</p></section>
-<div class="band band-rfid fade" style="background:radial-gradient(ellipse at 50% 30%,#123666,#060709)"><img src="img/ds/p-rfid.webp" alt="Smart RFID Door Lock artwork" loading="lazy"></div>
+<div class="band band-rfid band-net fade" style="background:radial-gradient(ellipse at 50% 30%,#123666,#060709)"><div class="net" data-motion="rfid" data-pos=".5,.45" data-mpos=".5,.4"></div><p class="ag">ACCESS GRANTED</p></div>
 <section class="gal"><span class="num">The build</span>
   <div class="g1">
    <figure class="fade"><img src="img/ds/rfid-team.webp" alt="Kalpesh and his teammates with the smart door lock prototype in the Project Lab" loading="lazy"></figure>
@@ -75,5 +75,6 @@
 <script src="js/ds.js?v=e7" defer></script>
 <script src="js/mould.js?v=m4" defer></script>
 <script src="js/pixel.js?v=p1" defer></script>
+<script src="js/motion.js?v=1" defer></script>
 </body>
 </html>
