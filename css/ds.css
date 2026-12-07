@@ -487,3 +487,14 @@ a.fd-it:hover{background:rgba(255,255,255,.1);border-color:rgba(31,143,255,.6);t
 .fd-im .fd-fg{width:auto;height:auto;max-width:100%;max-height:100%;padding:0;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.08);filter:none}
 .fd-im,.fd-im.fd-wide{aspect-ratio:auto;height:250px}
 @media(max-width:700px){.fd-im,.fd-im.fd-wide{height:230px}}
+/* aurora circle buttons */
+.circ,.circ.blue{background:#2340d6;box-shadow:0 26px 70px -14px rgba(90,80,255,.6),inset 0 1px 1px rgba(255,255,255,.45),inset 0 22px 34px -18px rgba(255,255,255,.4);font-weight:500;letter-spacing:-.01em;transition:transform .5s var(--out),box-shadow .5s var(--out)}
+.circ::before,.circ.blue::before{display:none}
+.circ::after,.fab::after{content:"";position:absolute;inset:-40%;z-index:-1;background:conic-gradient(from 0deg,#1f8fff,#6a4dff,#00d4ff,#334bd3,#1f8fff);filter:blur(22px);animation:aurora 9s linear infinite;transition:filter .5s}
+.circ span{position:relative;z-index:1;text-shadow:0 2px 10px rgba(0,0,0,.3)}
+.circ:hover{box-shadow:0 30px 90px -10px rgba(110,90,255,.8),inset 0 1px 1px rgba(255,255,255,.55)}
+.circ:hover::after{animation-duration:3s;filter:blur(18px) brightness(1.15)}
+@keyframes aurora{to{transform:rotate(1turn)}}
+.fab,.menu-open .fab{background:#2340d6;isolation:isolate;box-shadow:0 14px 40px -8px rgba(90,80,255,.6),inset 0 1px 1px rgba(255,255,255,.45)}
+.ftt.mail{position:relative;overflow:hidden;isolation:isolate;background:#2340d6;box-shadow:0 24px 60px -16px rgba(90,80,255,.55),inset 0 1px 1px rgba(255,255,255,.35)}
+.ftt.mail::after{content:"";position:absolute;inset:-120% -40%;z-index:-1;background:conic-gradient(from 0deg,#1f8fff,#6a4dff,#00d4ff,#334bd3,#1f8fff);filter:blur(40px);animation:aurora 14s linear infinite}
