@@ -463,3 +463,9 @@ a.fd-it:hover{background:rgba(255,255,255,.1);border-color:rgba(31,143,255,.6);t
 .fd{padding-top:clamp(70px,9vh,110px)}
 @media(max-width:700px){.fd{padding-top:90px;padding-bottom:70px}}
 .fd-im{align-self:flex-start}
+/* posts: swipe instead of auto-scroll */
+.fd-vw{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--wrap);-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask:none;mask:none;overscroll-behavior-x:contain}
+.fd-vw::-webkit-scrollbar{display:none}
+.fd-tr{animation:none;gap:24px;padding:0 var(--wrap)}
+.fd-it{flex:none;scroll-snap-align:start}
+@media(max-width:700px){.fd-tr{gap:14px;padding:0 var(--gut)}.fd-vw{scroll-padding-left:var(--gut)}}

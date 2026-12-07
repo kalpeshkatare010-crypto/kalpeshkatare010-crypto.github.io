@@ -1,4 +1,4 @@
-/* Latest-posts ticker: reads /posts.json (newest first) and scrolls it continuously. */
+/* Latest posts: reads /posts.json (newest first) into a swipeable row of cards. */
 (function(){
   var box=document.querySelector('[data-feed]'); if(!box) return;
   var NAME={x:'X',linkedin:'LinkedIn'};
@@ -21,13 +21,7 @@
     list=(list||[]).filter(function(p){return p&&p.text}).sort(function(a,b){return (b.date||'').localeCompare(a.date||'')}).slice(0,12);
     if(!list.length) return;
     var run=list.map(item).join('');
-    var tr=box.querySelector('.fd-tr');
-    // repeat until one copy is wider than the screen, then double it for a seamless loop
-    var once=run; tr.innerHTML=once;
-    var n=1; while(tr.scrollWidth<window.innerWidth*1.2&&n<8){once+=run;tr.innerHTML=once;n++}
-    tr.innerHTML='<div class="fd-g">'+once+'</div><div class="fd-g" aria-hidden="true">'+once+'</div>';
-    tr.querySelectorAll('.fd-g[aria-hidden] a').forEach(function(a){a.tabIndex=-1});
-    var w=tr.firstChild.scrollWidth; tr.style.setProperty('--fd-dur',Math.max(40,w/22)+'s');
+    box.querySelector('.fd-tr').innerHTML=run;
     box.hidden=false;
   }).catch(function(){});
 })();
