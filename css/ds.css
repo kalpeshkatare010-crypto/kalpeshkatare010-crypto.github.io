@@ -469,3 +469,5 @@ a.fd-it:hover{background:rgba(255,255,255,.1);border-color:rgba(31,143,255,.6);t
 .fd-tr{animation:none;gap:24px;padding:0 var(--wrap)}
 .fd-it{flex:none;scroll-snap-align:start}
 @media(max-width:700px){.fd-tr{gap:14px;padding:0 var(--gut)}.fd-vw{scroll-padding-left:var(--gut)}}
+.fd-im.fd-wide{width:210px;aspect-ratio:73/45}
+@media(max-width:700px){.fd-im.fd-wide{width:140px}}

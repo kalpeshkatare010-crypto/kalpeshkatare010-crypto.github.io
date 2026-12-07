@@ -12,7 +12,7 @@
   function item(p){
     var pl=(p.platform||'').toLowerCase(), u=String(p.url||PROFILE[pl]||''), link=/^https:\/\//.test(u);
     var img=String(p.image||'');
-    var inner=(img?'<span class="fd-im"><img src="'+esc(img)+'" alt="" loading="lazy"></span>':'')+
+    var inner=(img?'<span class="fd-im'+(p.wide?' fd-wide':'')+'"><img src="'+esc(img)+'" alt="" loading="lazy"></span>':'')+
       '<span class="fd-bd"><span class="fd-mt"><span class="fd-ic">'+(ICON[pl]||'')+'</span><span class="fd-pl">'+esc(NAME[pl]||pl)+'</span><span>'+esc(when(p.date))+'</span></span>'+
       '<span class="fd-tx">'+esc(p.text)+'</span>'+(link?'<span class="fd-go">View post ↗</span>':'')+'</span>';
     return link?'<a class="fd-it" href="'+esc(u)+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="fd-it">'+inner+'</div>';
