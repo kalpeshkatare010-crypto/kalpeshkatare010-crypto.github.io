@@ -500,3 +500,8 @@ a.fd-it:hover{background:rgba(255,255,255,.1);border-color:rgba(31,143,255,.6);t
 .ftt.mail::after{content:"";position:absolute;inset:-120% -40%;z-index:-1;background:conic-gradient(from 0deg,#1f8fff,#6a4dff,#00d4ff,#334bd3,#1f8fff);filter:blur(40px);animation:aurora 14s linear infinite}
 .ph2 .net{position:absolute;inset:0;z-index:1;-webkit-mask:linear-gradient(to top,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 30%,#000 62%);mask:linear-gradient(to top,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 30%,#000 62%)}
 .ph2 .net canvas{display:block}
+.band-net .net{position:absolute;inset:0;z-index:0}
+.band-net .net canvas{display:block}
+.band-net::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 55% 30% at 50% 50%,rgba(7,9,15,.85),rgba(7,9,15,0));pointer-events:none}
+.band-net img.logo{position:relative;z-index:2;width:46%;border-radius:0;box-shadow:none;filter:drop-shadow(0 6px 30px rgba(31,143,255,.25))}
+@media(max-width:700px){.band-net img.logo{width:78%}}

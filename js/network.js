@@ -1,6 +1,7 @@
 /* Animated polymer-network background: drifting nodes linked like chains. */
 (function(){
-  var host=document.querySelector('[data-network]'); if(!host) return;
+  document.querySelectorAll('[data-network]').forEach(init);
+  function init(host){
   var cv=document.createElement('canvas'); cv.setAttribute('aria-hidden','true'); host.appendChild(cv);
   var ctx=cv.getContext('2d'), dpr=Math.min(window.devicePixelRatio||1,2), W=0,H=0, nodes=[], run=true, raf=0;
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -11,7 +12,7 @@
     W=host.clientWidth; H=host.clientHeight; cv.width=W*dpr; cv.height=H*dpr; cv.style.width=W+'px'; cv.style.height=H+'px';
     ctx.setTransform(dpr,0,0,dpr,0,0);
     LINK=W<700?135:Math.max(120,Math.min(190,W/7));
-    var n=Math.round(Math.min(110,Math.max(60,W*H/16000)));
+    var n=Math.round(Math.min(110,Math.max(+(host.dataset.min||60),W*H/16000)));
     nodes=[];
     for(var i=0;i<n;i++){
       var t=Math.random(), kind=t<.16?'blue':t<.5?'ring':'dot';
@@ -52,4 +53,5 @@
   host.parentElement.addEventListener('pointerleave',function(){mouse.x=mouse.y=-9999});
   if('IntersectionObserver' in window) new IntersectionObserver(function(es){es[0].isIntersecting?start():stop()}).observe(host);
   document.addEventListener('visibilitychange',function(){document.hidden?stop():start()});
+}
 })();
