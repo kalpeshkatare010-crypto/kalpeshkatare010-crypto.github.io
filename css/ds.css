@@ -459,3 +459,7 @@ a.fd-it:hover{background:rgba(255,255,255,.1);border-color:rgba(31,143,255,.6);t
 .fd-go{margin-top:auto;padding-top:14px;font-size:14px;color:var(--blue)}
 @media(max-width:700px){.fd-it{gap:14px;padding:12px;border-radius:22px}.fd-im{width:110px}.fd-tx{font-size:15px;margin-top:10px;-webkit-line-clamp:4}.fd-hd{flex-direction:column;gap:6px}}
 @media (prefers-reduced-motion:reduce){.fd-vw{overflow-x:auto}.fd-g+.fd-g{display:none}}
+.intro{z-index:2}
+.fd{padding-top:clamp(70px,9vh,110px)}
+@media(max-width:700px){.fd{padding-top:90px;padding-bottom:70px}}
+.fd-im{align-self:flex-start}
